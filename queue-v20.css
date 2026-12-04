@@ -1,0 +1,12 @@
+.v19-ticket select{max-width:100%;min-width:0;padding:10px;border:1px solid #a8c6df;border-radius:5px;background:white;color:#164875;font:inherit}.q20-count{text-align:center;white-space:nowrap}.q20-count strong{font-size:1.7em;line-height:1.2}.v19-ticket #q20-status:empty{display:none}.v19-ticket #q20-status{flex-basis:100%;color:#9a3412}.v19-ticket{flex-wrap:wrap}.q20-dialog{text-align:center;border:1px solid #b4cce0;border-radius:12px;padding:24px;max-width:min(420px,90vw);color:#164875}.q20-dialog::backdrop{background:#0006}.q20-dialog h2{color:#15803d;font-size:1.2em}.q20-dialog #q20-number{font-size:3.5em;color:#24649c}.q20-dialog button{background:#24649c;color:white;border:0;border-radius:5px;padding:10px 25px}@media(max-width:650px){.v19-ticket select{width:100%}.q20-count{flex:1}}
+
+/* V20.1 compact horizontal booking bar */
+body .v19-ticket{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:8px 12px;padding:8px 12px;min-height:0;height:auto}
+body .v19-ticket>div:first-child{flex:0 1 auto;min-width:0;font-size:13px;line-height:1.3}
+body .v19-ticket>div:first-child small{display:none}
+body .v19-ticket #q20-select{flex:1 1 220px;width:auto;max-width:100%;min-width:0;padding:6px 8px;font-size:13px;line-height:1.3}
+body .v19-ticket .q20-count{flex:0 0 auto;display:flex;align-items:center;gap:6px;font-size:12px}
+body .v19-ticket .q20-count strong{font-size:18px;line-height:1}
+body .v19-ticket #q20-book{flex:0 0 auto;width:auto;min-width:0;min-height:32px;padding:6px 12px;font-size:13px;line-height:1.3;white-space:nowrap}
+body .v19-ticket #q20-status{font-size:12px;flex-basis:100%}
+@media(max-width:760px){body .v19-ticket>div:first-child{flex-basis:100%}body .v19-ticket #q20-select{flex:1 1 100%}body .v19-ticket .q20-count{flex:1 1 auto}body .v19-ticket #q20-book{min-height:40px}}
